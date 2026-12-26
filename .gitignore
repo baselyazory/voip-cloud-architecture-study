@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+practical_lab/results/
+.venv/
+.DS_Store
